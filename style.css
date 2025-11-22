@@ -1,0 +1,33 @@
+#captchaWrapper {
+    width: 130px;
+    padding: 5px;
+    border: 1px solid #999;
+}
+
+.captchaDigit {
+    display: inline-block;
+    width: 40px;
+    height: 60px;
+    position: relative;
+    margin-right: 5px;
+}
+
+.pixel {
+    width: 10px;
+    height: 10px;
+    background: red;
+    position: absolute;
+}
+
+#captchaInput {
+    width: 120px;
+    height: 25px;
+    margin-top: 3px;
+    font-size: 16px;
+}
+
+#resultMsg {
+    font-size: 18px;
+    margin-top: 5px;
+    font-weight: bold;
+}
